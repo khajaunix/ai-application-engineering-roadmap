@@ -450,3 +450,61 @@ Set up and verify the Python development environment.
 
 This version is much better suited to what we discussed: **compact, practical, and maintainable**. It can grow as we progress, but it should not become another textbook.
 ```
+
+Agreed. We should keep the notes **very compact**.
+
+Replace the Python section with this:
+
+````markdown
+# Python Environment
+
+- Python: `3.11.0`
+- Decision: Use Python 3.11.x for this journey.
+
+Verify:
+
+```powershell
+python --version
+pip --version
+````
+
+## Project Virtual Environment
+
+Each application gets its own `.venv`.
+
+Create:
+
+```powershell
+python -m venv .venv
+```
+
+Activate:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+Verify:
+
+```powershell
+where.exe python
+```
+
+Upgrade pip:
+
+```powershell
+python -m pip install --upgrade pip
+```
+
+Current Project 1 environment:
+
+```text
+Python: 3.11.0
+pip: 26.2.1
+```
+
+```
+
+That's enough. Going forward, we'll maintain this same **short format** for every setup/tool we introduce.
+```
+
